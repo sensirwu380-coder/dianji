@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/clion/project/stm32zgt6/dianji/build/MinSizeRel/cmake_install.cmake",
+		"D:/clion/project/stm32zgt6/dianji/build/MinSizeRel/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
